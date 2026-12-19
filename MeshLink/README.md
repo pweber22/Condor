@@ -569,7 +569,20 @@ struct StatusPayload
 
 ---
 
-# 13. Summary
+
+# 13. Heltec Node Configuration
+
+## 13.1 Ground
+* Primary channel: encrypted Meshlink Channel
+    
+## 13.2 Air
+* Primary channel: default
+* Secondary channel: encrypted Meshlink Channel
+* Serial module: proto
+* Serial RX pin: 5 
+* Serial TX pin: 6 
+
+# 14. Summary
 
 ## MeshLink Philosophy
 

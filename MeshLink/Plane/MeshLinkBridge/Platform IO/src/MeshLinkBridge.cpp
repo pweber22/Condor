@@ -91,8 +91,12 @@ void setup() {
   meshtasticSetCallbacks(handleMeshLinkPayload, handleRadioText, handleRadioRssi);
   meshtasticBegin();
   MAVLINK_SERIAL.begin(115200);
-  delay(100);
+  delay(1000);
   Serial.println(F("MeshLink bridge boot"));
+  Serial.print("Meshlink vehicle ID: ");
+  Serial.println(MY_VEHICLE_ID);
+  Serial.print("MeshLink protocol version: ");
+  Serial.println(PROTOCOL_VERSION);
   Serial.println(F("Telemetry, flight controller, and command bridge initialized"));
   randomSeed(analogRead(0));
   lastTM = millis();
